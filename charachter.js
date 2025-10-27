@@ -53,7 +53,7 @@ try {
     let span = document.querySelector("#spansee")
 
     // Supprime elemnts anciens pour eviter duplic
-    divlettbig.innerHTML = ''; // ✅ meilleure méthode que querySelectorAll().forEach(remove)
+    divlettbig.innerHTML = ''; 
 
     // Affiche ou cache le span d'information selon le texte est vide ou non
     span.style.display = text ? "none" : "inline-block";
@@ -111,8 +111,7 @@ try {
   // event spaces exclus
   // excludeSpacesCheckbox.onchange = () => textarea.dispatchEvent(new Event('input'))
   excludeSpacesCheckbox.addEventListener('change', () => {
-    updateStats() // ✅ plus explicite que de redéclencher input
-  })
+    updateStats()
 
   // Afficher ou cacher set char limit => input  
   setCharLimitCheckbox.addEventListener('change', () => {
@@ -138,7 +137,7 @@ try {
     updateStats()
     
   })
-// --- Fonction Approx Reading Time --- 
+// fct approx Reading Time 
 function approxReadingTime(text, mpm = 200) {
   if (!text || typeof text !== 'string') return 'Approx reading time: 0 minute'
   let parts = text.trim().split(/\s+/);
@@ -209,5 +208,6 @@ readingTimeEl.textContent = approxReadingTime(fullText)
 } catch (error) {
   console.log(error)
 }
+
 
 
