@@ -112,7 +112,7 @@ try {
   // excludeSpacesCheckbox.onchange = () => textarea.dispatchEvent(new Event('input'))
   excludeSpacesCheckbox.addEventListener('change', () => {
     updateStats()
-
+  })
   // Afficher ou cacher set char limit => input  
   setCharLimitCheckbox.addEventListener('change', () => {
     if (setCharLimitCheckbox.checked) {
@@ -208,6 +208,7 @@ readingTimeEl.textContent = approxReadingTime(fullText)
 } catch (error) {
   console.log(error)
 }
+
 
 
 
