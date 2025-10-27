@@ -28,8 +28,9 @@ try {
       btn_mode.classList.add('dark')
       btn_img.src='icon-sun.svg'
       textarea.style.backgroundColor = "rgb(66, 64, 64)"
+      textarea.style.color='white'
       logo.src="logo-dark-theme.svg"
-      seeMoreBtn.style.backgroundColor='white'
+      seeMoreBtn.style.backgroundColor='#E0E0E0'
     } else { // Passer du mode sombre =>clair
       body.classList.remove('dark')
       body.classList.add('light')
@@ -37,6 +38,7 @@ try {
       btn_mode.classList.add('light')
       btn_img.src='icon-moon.svg'
       textarea.style.backgroundColor = "var(--background-color)"
+      textarea.style.color='#27282C'
       logo.src="logo-light-theme.svg"
       seeMoreBtn.style.backgroundColor='#aaa'
     }
@@ -207,3 +209,4 @@ readingTimeEl.textContent = approxReadingTime(fullText)
 } catch (error) {
   console.log(error)
 }
+
