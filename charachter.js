@@ -57,7 +57,7 @@ try {
 
     // Affiche ou cache le span d'information selon le texte est vide ou non
     span.style.display = text ? "none" : "inline-block";
-
+    text = text.toLowerCase()
     let deja = [];
     for (let i = 0; i < text.length; i++) {
       let lettre = text[i];
@@ -208,6 +208,7 @@ readingTimeEl.textContent = approxReadingTime(fullText)
 } catch (error) {
   console.log(error)
 }
+
 
 
 
