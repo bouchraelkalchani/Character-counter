@@ -28,7 +28,7 @@ try {
       btn_mode.classList.add('dark')
       btn_img.src='icon-sun.svg'
       textarea.style.backgroundColor = "rgb(66, 64, 64)"
-      textarea.style.color='white'
+      textarea.style.color='#E0E0E0'
       logo.src="logo-dark-theme.svg"
       seeMoreBtn.style.backgroundColor='#E0E0E0'
     } else { // Passer du mode sombre =>clair
@@ -209,4 +209,5 @@ readingTimeEl.textContent = approxReadingTime(fullText)
 } catch (error) {
   console.log(error)
 }
+
 
